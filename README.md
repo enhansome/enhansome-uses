@@ -527,6 +527,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [Michael Vivirito](https://michaelvivirito.com/uses) — SRE and homelab tinkerer running FreeBSD, NixOS, and Proxmox. Self-hosted everything, local LLMs on a GPU-passthrough VM, and a Telegram-driven Obsidian second brain.
 * [Helen Chong](https://helenchong.dev/uses) — Graphic designer turned web and software developer based in Malaysia.
 * [Julian Stark](https://julianstark.de/uses) — WordPress Web Developer & Entrepreneur
+* [Mathieu Mari](https://www.mathieumari.com/uses) — Freelance web developer in Isère, France: custom software, AI agents and websites for small businesses.
 * [Aris Ripandi](https://ripandis.com/uses) — Software engineer & educator. Open Source enthusiast.
 * [Teo Ruiz](https://teoruiz.com/uses/) — 20 years an engineer. CTO. Entrepreneur.
 * [Shubham Battoo](https://shubhambattoo.in/uses) — Software Engineer focused on Web Technologies from India.
@@ -593,6 +594,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [Bojan Bedrač](https://www.improvebadcode.com/uses) — Coding the future, one line of code at a time.
 * [Yannick Le Roux](https://yannickleroux.com/uses) — Second career web dev, French living in San Diego, retired DJ.
 * [Zubin Khavarian](https://zubin.dev/uses/) — Software engineer building learning apps and 3D games for the web and iOS.
+* [Jacob Winters](https://jacobwinters.com/uses) — Obscure programming language enthusiast. Web dev trying to remove more lines than I add. I blog in handwritten XHTML and you can't stop me.
 * [Eric Raslich](https://ericraslich.com/uses) — Boat captain, web developer, marine biologist, solving science and communication problems with web technologies.
 * [Sagar Soni](https://sagarsoni.dev/uses/) — Full Stack JS, PHP and WordPress Developer in day. Android & Linux enthusiast by night
 * [Paulo Regina](https://pauloregina.com/uses.html) — Full Stack Web Developer
@@ -1006,4 +1008,4 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-23._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-24._

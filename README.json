@@ -506,7 +506,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-23T22:56:15.269Z",
+    "last_updated": "2026-11-24T21:34:52.739Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of /uses pages detailing developer setups, gear, software and configs.",
@@ -514,7 +514,7 @@
       "id": 94143026,
       "language": "JavaScript",
       "license": null,
-      "last_commit": "2026-11-23T02:39:32Z",
+      "last_commit": "2026-11-24T15:48:05Z",
       "open_issues": 26,
       "owner": "wesbos",
       "repo": "awesome-uses",
@@ -523,7 +523,7 @@
         "hacktoberfest"
       ]
     },
-    "original_repository_sha": "756532a8f1ced1def1d108ac1bd8b67763b58f84",
+    "original_repository_sha": "9fcccabefcb94bf0230af063ac74f88dbd909cdb",
     "enhanced_repository": "enhansome/enhansome-uses",
     "enhanced_repository_description": null,
     "title": "Awesome → Visit uses.tech for a good time with stars"

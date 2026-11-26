@@ -31,7 +31,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 
 # Awesome Uses ![Awesome][awesome-badge]
 
-* [Jonas Jore](https://github.com/JonasJore/dotfiles/blob/master/uses-tech.md) ⭐ 3 | 🐛 0 | 🌐 Lua | 📅 2026-11-01 — Fullstack Developer, Problemsolving, coffee and fancy terminaltricks!
+* [Jonas Jore](https://github.com/JonasJore/dotfiles/blob/master/uses-tech.md) ⭐ 3 | 🐛 0 | 🌐 Lua | 📅 2026-11-26 — Fullstack Developer, Problemsolving, coffee and fancy terminaltricks!
 * [Francisco Valloire](https://github.com/frajova/what-i-use) ⭐ 2 | 🐛 0 | 📅 2020-10-11 — Frontend developer, self-taught, enthusiastic and passionate about new technologies.
 * [Bala Hantsi](https://github.com/bhantsi/uses) ⭐ 1 | 🐛 0 | 📅 2023-01-01 — Software developer, full stack developer (in training), lately focused on frontend. Enjoy traveling and gaming.
 * [Dhananjay Porwal](https://github.com/DhananjayPorwal/Grey-Test/blob/gh-pages/dhananjayporwal_uses.md) ⭐ 1 | 🐛 0 | 🌐 C | 📅 2021-07-27 — Self taught Cyber Security Analyst, Graphic Designer and Front-end Developer
@@ -674,6 +674,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [Zubair Ibn Zamir](https://zubairiz.com/uses) — Full-Stack Developer. Cloud Practitioner. Open source contributor. Localization volunteer.
 * [Tony Lockhart](https://tlockhart.github.io/portfolio/#uses) — Full Stack Developer, Designer, and Instructor
 * [Wojciech M. Wnuk](https://lanius.dev/uses) — Magento developer, Linux and FOSS enthusiast.
+* [Akhyar Amarullah](https://akhy.dev/uses) — Software Engineer based in Yogyakarta, Indonesia. Working on infrastructure, developer tooling, and systems.
 * [Joshua Baker](https://www.joshuabaker.com/uses) — Software engineer, designer, and entrepreneur.
 * [Leonardo Melo](https://www.leomeloxp.dev/uses) — Full stack web developer. Typescript lover, always learning new stuff.
 * [Neal Wang](https://nealwang.dev/uses) — Aspiring distributed systems engineer
@@ -1008,4 +1009,4 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-25._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-26._

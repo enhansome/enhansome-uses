@@ -506,7 +506,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-26T20:34:42.418Z",
+    "last_updated": "2026-11-27T20:20:42.631Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of /uses pages detailing developer setups, gear, software and configs.",
@@ -515,7 +515,7 @@
       "language": "JavaScript",
       "license": null,
       "last_commit": "2026-11-26T18:43:32Z",
-      "open_issues": 25,
+      "open_issues": 26,
       "owner": "wesbos",
       "repo": "awesome-uses",
       "stars": 5313,

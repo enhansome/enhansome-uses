@@ -506,7 +506,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T19:34:49.961Z",
+    "last_updated": "2026-12-01T00:25:04.262Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of /uses pages detailing developer setups, gear, software and configs.",
@@ -518,7 +518,7 @@
       "open_issues": 25,
       "owner": "wesbos",
       "repo": "awesome-uses",
-      "stars": 5313,
+      "stars": 5312,
       "topics": [
         "hacktoberfest"
       ]

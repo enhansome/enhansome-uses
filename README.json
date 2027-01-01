@@ -15,7 +15,7 @@
             "id": 182463416,
             "language": "Lua",
             "license": null,
-            "last_commit": "2026-11-26T20:01:55Z",
+            "last_commit": "2026-12-06T11:30:51Z",
             "open_issues": 0,
             "owner": "JonasJore",
             "repo": "dotfiles",
@@ -506,7 +506,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T09:30:44.474Z",
+    "last_updated": "2027-01-01T19:06:09.812Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of /uses pages detailing developer setups, gear, software and configs.",
@@ -514,16 +514,16 @@
       "id": 94143026,
       "language": "JavaScript",
       "license": null,
-      "last_commit": "2026-11-28T00:06:20Z",
-      "open_issues": 25,
+      "last_commit": "2026-12-28T20:26:05Z",
+      "open_issues": 28,
       "owner": "wesbos",
       "repo": "awesome-uses",
-      "stars": 5313,
+      "stars": 5321,
       "topics": [
         "hacktoberfest"
       ]
     },
-    "original_repository_sha": "8070fd9814fb658f84b4479d87fa055e67551820",
+    "original_repository_sha": "6e0906b95a22e9981c6c2750cd838fa45b8e6c32",
     "enhanced_repository": "enhansome/enhansome-uses",
     "enhanced_repository_description": null,
     "title": "Awesome → Visit uses.tech for a good time with stars"

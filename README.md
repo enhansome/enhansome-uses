@@ -80,6 +80,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [Phuc Bui](https://phucbm.com/uses) — Creative Frontend Engineer. I create things for designers and developers, usually open source.
 * [Luke Haas](https://lukehaas.me/uses) — Software developer, tinkerer
 * [Loic Leray](https://www.loicleray.com/uses) — Veterinarian turned CRUD-monkey and tech sales guy. Extreme sports enthusiast.
+* [Peter Prevos](https://peterprevos.com/uses/) — Data scientist, philosopher, and theatrical magician exploring the boundaries of perception and rationality.
 * [Hayo Bethlehem](https://hayobethlehem.nl/about/uses) — Strategic adviser on digital government in the Netherlands.
 * [Sachin Kukreja](https://sachinkukreja.dev/uses) — Full-stack engineer learning, applying and transforming softwares
 * [Sameer Bajaj](https://sameerbajaj.com/uses) — Staff / Principal Product Manager & Software Engineer building developer tooling, AI agent systems, and productivity workflows.
@@ -100,6 +101,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [MD. Shibbir Ahmed](https://shibbir.me/uses) — Senior Full Stack Engineer building web applications, homelab infrastructure, and developer tools.
 * [Tony Dehnke 🇨🇦](https://tonydehnke.com/uses/) — Digital nomad & non-technical founder running a business from a backpack with Apple Vision Pro as a virtual display
 * [Shreya Sawardekar](https://shreya-sawardekar.github.io/uses/) — Technical Lead, Front-End Developer from Goa.
+* [Giuseppe Frattura](https://www.giuseppefrattura.com/uses/) — Software developer in Milan building backend systems, homelab tools, and macOS apps. Passionate about AI, photography, and running.
 * [Luca Lischetti](https://sirlisko.com/uses) — Ciao! I'm another fellow developer, cook, hiker, dungeon crawler, and maker of things.
 * [Joshua Morris](https://joshuamorris.info/uses/) — Software engineer, writer, and open-web enthusiast.
 * [Jared Rigby](https://jaredrigby.co.uk/uses/) — Creative technologist and indie game developer.
@@ -306,6 +308,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [Andrej Gajdos](https://andrejgajdos.com/uses/) — Startup CTO | Tech Lead | Software Architect | Dev
 * [Emmanuel Gautier](https://www.emmanuelgautier.com/uses) — Solution Architect & Fullstack Developer living in France. Tech enthusiast and Data Lover.
 * [Emma Goto](https://www.emgoto.com/uses/) — Australian-Japanese software engineer and blogger
+* [Tito](https://mynameistito.com/uses) — I build developer tools and run game servers in New Zealand.
 * [Joseph Jude](https://jjude.com/uses/) — CTO | Podcast Host | Indie Developer | Homeschooling Dad
 * [Mahesh Rijal](https://maheshrijal.com/uses) — Human, Troubleshooter, Amateur Swimmer, Reader
 * [Vega Deftwing](https://opguides.info/uses/) — Furry forging firmware from frustration
@@ -379,6 +382,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [Camille Hodoul](https://camillehdl.dev/uses/) — Remote fullstack developer, mostly Javascript & PHP
 * [Diogo Ferreira](https://diogoferreira.pt/uses) — Linux System Administrator and DevOps aficionado. Sometimes I write on the internet.
 * [Diogo Palhais](https://diogopalhais.xyz/uses) — Senior software engineer in Porto, building web and web3 apps. My uses page is a spread in a scrapbook.
+* [Nick Kavunenko](https://kavunenko.com/uses/) — AI engineer in Luxembourg. Builds AI agents and automation, creator of the open-source workflow engine ALLMA
 * [Igor Konoiko](https://j-tap.vr9.pro/en/uses) — Full stack engineer. In web development since 2012, now also building mobile apps and games
 * [Afaq Rashid](https://www.afaqrashid.com/uses) — Full-stack developer building for the web with Next.js, React and TypeScript.
 * [Zlatan Stajic](https://zlatanstajic.com/uses) — Senior Backend Engineer PHP & Laravel
@@ -477,7 +481,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [Mac App Index](https://macappindex.com/uses) — Independent Mac app catalog and editorial setup for testing Apple Silicon hardware, native macOS utilities, and developer tools.
 * [Michael Rolfsen](https://boldandfriendly.de/uses) — Designer and Front-of-the-Front-End Dev. I suck at guitar.
 * [Michael Read](https://www.michaelcread.com/uses) — Full Stack Web Developer.
-* [Adam Mudianto](https://mudiadamz.github.io/uses/) — Developer lead from Indonesia. I lead the building of software, games and tools for AI agents, and have made software since 2015.
+* [Adam Mudianto](https://mudiadamz.github.io/uses/) — Developer lead from Indonesia. I lead the building of software, games and tools for AI agents, and gaming.men, a list of browser games made by Indonesians. Making software since 2015.
 * [Max Bonnefin](https://bonnef.in/uses) — Senior back-end software engineer in Chesterfield, England.
 * [João Pescada](https://joaopescada.com/uses) — Technologist and Consultant for web apps
 * [Tetri Mesquita](https://tetri.net/uses) — Software Architect, specialist in Full Stack C#, innovator in Technology for Agribusiness
@@ -936,4 +940,4 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
